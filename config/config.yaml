@@ -1,0 +1,9 @@
+video:
+  width: 640
+  height: 480
+thresholds:
+  ear_threshold: 0.20
+  mar_threshold: 0.60
+  ear_consec_frames: 20
+  mar_consec_frames: 15
+landmark_detector: dlib  # or mediapipe

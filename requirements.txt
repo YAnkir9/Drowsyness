@@ -1,0 +1,10 @@
+opencv-python
+numpy
+pillow
+pygame
+streamlit
+mediapipe
+# dlib is optional; install if you can build it on your system
+# If dlib is difficult to install, the app will fall back to MediaPipe's face mesh.
+# To install dlib via pip you may need system build tools: cmake, boost, etc.
+# pip install dlib

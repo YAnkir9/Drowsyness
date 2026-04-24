@@ -1,0 +1,35 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local tooling and environments
+.venv/
+venv/
+env/
+.env
+.codex
+
+# Generated runtime output
+logs/
+
+# Local test suites kept out of GitHub for this repo
+tests/
+testing/
+
+# Keep repository structure without uploading private/local assets
+dataset/*
+!dataset/.gitkeep
+!dataset/README.md
+
+models/*
+!models/.gitkeep
+!models/README.md
+
+# Large local model artifacts
+shape_predictor_68_face_landmarks.dat*
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
